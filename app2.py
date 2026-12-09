@@ -1,1 +1,1 @@
-print("hello app2")
+print("hello world")
